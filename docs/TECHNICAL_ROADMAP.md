@@ -1,4 +1,4 @@
-# Technical Roadmap — Zero-Building Earth
+# Technical Roadmap — AftemanWorld
 
 Engineering-only implementation plan built around a **$0/month free-tier MVP stack**.
 

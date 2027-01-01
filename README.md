@@ -1,4 +1,4 @@
-# Zero-Building Earth
+# AftemanWorld
 
 A decentralized, Lego/Minecraft-style open voxel world built on **real-world primordial Earth terrain** — before modern roads, bridges, or buildings existed.
 

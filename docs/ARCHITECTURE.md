@@ -1,4 +1,4 @@
-# Architecture — Zero-Building Earth
+# Architecture — AftemanWorld
 
 Technical architecture for a decentralized, voxel-based open world grounded in primordial Earth topography.
 
